@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360">
+  <defs>
+    <linearGradient id="sky3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c7d2fe"/><stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#sky3)"/>
+  <rect x="0" y="295" width="600" height="65" fill="#94a3b8"/>
+  <!-- Background Skyline -->
+  <rect x="40" y="130" width="90" height="165" fill="#cbd5e1"/>
+  <rect x="470" y="110" width="95" height="185" fill="#cbd5e1"/>
+  <!-- Modern Glass Condo Tower -->
+  <rect x="165" y="45" width="270" height="250" rx="4" fill="#1e293b"/>
+  <rect x="178" y="60" width="244" height="235" fill="#e0f2fe"/>
+  <!-- Horizontal Concrete Floor Slabs -->
+  <rect x="160" y="96" width="280" height="12" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="160" y="144" width="280" height="12" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="160" y="192" width="280" height="12" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="160" y="240" width="280" height="12" fill="#ffffff" stroke="#cbd5e1"/>
+  <!-- Glass Vertical Dividers -->
+  <line x1="255" y1="60" x2="255" y2="295" stroke="#1e293b" stroke-width="3"/>
+  <line x1="345" y1="60" x2="345" y2="295" stroke="#1e293b" stroke-width="3"/>
+  <!-- Lobby -->
+  <rect x="265" y="254" width="70" height="41" fill="#0f172a"/>
+  <circle cx="118" cy="278" r="22" fill="#16a34a"/>
+  <circle cx="482" cy="278" r="22" fill="#16a34a"/>
+</svg>

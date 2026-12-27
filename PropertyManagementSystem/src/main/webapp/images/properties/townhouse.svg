@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360">
+  <defs>
+    <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#93c5fd"/><stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#sky2)"/>
+  <rect x="0" y="290" width="600" height="70" fill="#4ade80"/>
+  <rect x="0" y="314" width="600" height="46" fill="#94a3b8"/>
+  <!-- Row of 3 Modern Townhouses -->
+  <!-- Unit 1 -->
+  <rect x="75" y="120" width="145" height="194" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <polygon points="70,120 147,68 225,120" fill="#334155"/>
+  <rect x="98" y="142" width="42" height="46" rx="2" fill="#0ea5e9" stroke="#1e293b" stroke-width="2"/>
+  <rect x="156" y="142" width="42" height="46" rx="2" fill="#0ea5e9" stroke="#1e293b" stroke-width="2"/>
+  <rect x="98" y="220" width="52" height="94" fill="#475569"/>
+  <rect x="164" y="240" width="36" height="74" fill="#b45309"/>
+  <!-- Unit 2 -->
+  <rect x="225" y="110" width="150" height="204" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <polygon points="220,110 300,56 380,110" fill="#1e293b"/>
+  <rect x="248" y="136" width="44" height="48" rx="2" fill="#38bdf8" stroke="#1e293b" stroke-width="2"/>
+  <rect x="308" y="136" width="44" height="48" rx="2" fill="#38bdf8" stroke="#1e293b" stroke-width="2"/>
+  <rect x="248" y="218" width="54" height="96" fill="#334155"/>
+  <rect x="316" y="240" width="38" height="74" fill="#1d4ed8"/>
+  <!-- Unit 3 -->
+  <rect x="380" y="120" width="145" height="194" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+  <polygon points="375,120 452,68 530,120" fill="#334155"/>
+  <rect x="403" y="142" width="42" height="46" rx="2" fill="#0ea5e9" stroke="#1e293b" stroke-width="2"/>
+  <rect x="461" y="142" width="42" height="46" rx="2" fill="#0ea5e9" stroke="#1e293b" stroke-width="2"/>
+  <rect x="403" y="220" width="52" height="94" fill="#475569"/>
+  <rect x="469" y="240" width="36" height="74" fill="#047857"/>
+  <!-- Shrubs -->
+  <circle cx="48" cy="292" r="22" fill="#15803d"/>
+  <circle cx="556" cy="292" r="24" fill="#15803d"/>
+</svg>

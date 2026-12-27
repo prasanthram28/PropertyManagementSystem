@@ -1,0 +1,1 @@
+Paste your mysql-connector-j-8.x.x.jar file here (WEB-INF/lib), then Refresh in Eclipse.

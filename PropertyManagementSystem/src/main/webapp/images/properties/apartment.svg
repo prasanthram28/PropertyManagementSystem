@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360">
+  <defs>
+    <linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bae6fd"/><stop offset="100%" stop-color="#f0f9ff"/>
+    </linearGradient>
+    <linearGradient id="bldg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/><stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#sky1)"/>
+  <circle cx="500" cy="68" r="32" fill="#fef08a" opacity="0.85"/>
+  <ellipse cx="130" cy="70" rx="55" ry="18" fill="#ffffff" opacity="0.8"/>
+  <ellipse cx="165" cy="64" rx="40" ry="16" fill="#ffffff" opacity="0.8"/>
+  <rect x="0" y="285" width="600" height="75" fill="#86efac"/>
+  <rect x="0" y="308" width="600" height="52" fill="#cbd5e1"/>
+  <!-- Modern Apartment Complex -->
+  <rect x="115" y="75" width="370" height="233" rx="6" fill="url(#bldg1)" stroke="#94a3b8" stroke-width="2"/>
+  <rect x="115" y="75" width="370" height="16" fill="#334155"/>
+  <!-- Left Wing Balconies & Windows -->
+  <rect x="140" y="112" width="82" height="34" rx="3" fill="#38bdf8" stroke="#1e293b" stroke-width="2"/>
+  <rect x="140" y="140" width="82" height="10" fill="#64748b"/>
+  <rect x="140" y="168" width="82" height="34" rx="3" fill="#38bdf8" stroke="#1e293b" stroke-width="2"/>
+  <rect x="140" y="196" width="82" height="10" fill="#64748b"/>
+  <rect x="140" y="224" width="82" height="34" rx="3" fill="#38bdf8" stroke="#1e293b" stroke-width="2"/>
+  <rect x="140" y="252" width="82" height="10" fill="#64748b"/>
+  <!-- Center Glass Atrium -->
+  <rect x="248" y="102" width="104" height="206" fill="#1e3a8a" opacity="0.85"/>
+  <line x1="300" y1="102" x2="300" y2="308" stroke="#93c5fd" stroke-width="2"/>
+  <line x1="248" y1="154" x2="352" y2="154" stroke="#93c5fd" stroke-width="2"/>
+  <line x1="248" y1="206" x2="352" y2="206" stroke="#93c5fd" stroke-width="2"/>
+  <rect x="275" y="258" width="50" height="50" fill="#0f172a"/>
+  <!-- Right Wing Balconies & Windows -->
+  <rect x="378" y="112" width="82" height="34" rx="3" fill="#38bdf8" stroke="#1e293b" stroke-width="2"/>
+  <rect x="378" y="140" width="82" height="10" fill="#64748b"/>
+  <rect x="378" y="168" width="82" height="34" rx="3" fill="#38bdf8" stroke="#1e293b" stroke-width="2"/>
+  <rect x="378" y="196" width="82" height="10" fill="#64748b"/>
+  <rect x="378" y="224" width="82" height="34" rx="3" fill="#38bdf8" stroke="#1e293b" stroke-width="2"/>
+  <rect x="378" y="252" width="82" height="10" fill="#64748b"/>
+  <!-- Trees -->
+  <rect x="58" y="246" width="12" height="62" fill="#78350f"/>
+  <circle cx="64" cy="230" r="34" fill="#16a34a"/>
+  <rect x="526" y="252" width="12" height="56" fill="#78350f"/>
+  <circle cx="532" cy="236" r="30" fill="#15803d"/>
+</svg>
